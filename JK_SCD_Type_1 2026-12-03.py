@@ -1,4 +1,4 @@
-# Databricks notebook source
+# Databricks notebook 
 # MAGIC %sql
 # MAGIC select * from jakeer_scd_catalog.jakeer_scd_schema.jakeer_scd_emp;
 
